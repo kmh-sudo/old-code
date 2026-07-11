@@ -96,6 +96,36 @@
   <button>Subscribe</button>
   <button>Close</button>
 </dialog> -->
+<!-- <div class="shopping-cart">
+  <h2>Your Cart</h2>
+  <ul class="cart-items">
+    <li class="cart-item">
+      <span class="item-name">T-Shirt</span>
+      <input type="number" min="1" value="2" class="quantity-input" aria-label="Quantity for T-Shirt" />
+      <button class="remove-btn">Remove</button>
+    </li>
+    <li class="cart-item">
+      <span class="item-name">Hat</span>
+      <input type="number" min="1" value="1" class="quantity-input" aria-label="Quantity for Hat" />
+      <button class="remove-btn">Remove</button>
+    </li>
+  </ul>
+</div> -->
+
+<div class="progressive-disclosure">
+  <button id="show-details-btn" aria-expanded="false" aria-controls="extra-content">
+    Show More Details
+  </button>
+  <div id="extra-content" class="hidden" tabindex="-1">
+    <p>
+      Here are additional details that are revealed only when you want to see them.
+      This keeps the interface clean and reduces cognitive load.
+    </p>
+  </div>
+</div>
+
+
+
 <form id="progressForm">
   <div class="form-progress" aria-label="Form progress">
     <label class="progress-label">Step <span id="currentStep">1</span> of <span id="totalSteps">4</span> (<span id="percentage">25%</span>)</label>
