@@ -286,7 +286,7 @@ dialog::backdrop {
 
 .progress-container {
   position: relative;
-  background-color: #555; 
+  background-color: #555;
   border-radius: 8px;
   height: 30px;
   overflow: hidden;
@@ -296,7 +296,7 @@ dialog::backdrop {
 .progress-bar {
   background-color: #4caf50;
   height: 100%;
-  width: 0; 
+  width: 0;
   border-radius: 8px 0 0 8px;
   transition: width 0.3s ease;
 }

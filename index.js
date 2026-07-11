@@ -99,44 +99,98 @@
 //   }
 // }
 
-const dialog = document.querySelector('dialog');
-const closeButton = dialog.querySelector('button:last-of-type');
-const openModalButton = document.getElementById('open-modal');
+// const dialog = document.querySelector('dialog');
+// const closeButton = dialog.querySelector('button:last-of-type');
+// const openModalButton = document.getElementById('open-modal');
 
-closeButton.addEventListener('click', () => {
-  dialog.close();
-});
+// closeButton.addEventListener('click', () => {
+//   dialog.close();
+// });
 
-openModalButton.addEventListener('click', () => {
-  dialog.showModal();
-});
+// openModalButton.addEventListener('click', () => {
+//   dialog.showModal();
+// });
 
-// Close the modal when clicking outside of it
-dialog.addEventListener('click', (event) => {
-  const rect = dialog.getBoundingClientRect();
-  const isInDialog = (
-    event.clientX >= rect.left &&
-    event.clientX <= rect.right &&
-    event.clientY >= rect.top &&
-    event.clientY <= rect.bottom
-  );
-  if (!isInDialog) {
-    dialog.close();
-  }
-}); 
+// // Close the modal when clicking outside of it
+// dialog.addEventListener('click', (event) => {
+//   const rect = dialog.getBoundingClientRect();
+//   const isInDialog = (
+//     event.clientX >= rect.left &&
+//     event.clientX <= rect.right &&
+//     event.clientY >= rect.top &&
+//     event.clientY <= rect.bottom
+//   );
+//   if (!isInDialog) {
+//     dialog.close();
+//   }
+// }); 
 
-const form = document.getElementById('multiStepForm');
+// const form = document.getElementById('multiStepForm');
+// const steps = form.querySelectorAll('.form-step');
+// const progressBar = form.querySelector('.progress-bar');
+// const progressText = form.querySelector('.progress-text');
+// const totalSteps = steps.length;
+
+// let currentStep = 0;
+
+// function updateProgress() {
+//   const percent = ((currentStep + 1) / totalSteps) * 100;
+//   progressBar.style.width = percent + '%';
+//   progressText.textContent = `Step ${currentStep + 1} of ${totalSteps}`;
+// }
+
+// function showStep(index) {
+//   steps.forEach((step, i) => {
+//     step.classList.toggle('active', i === index);
+//   });
+//   updateProgress();
+// }
+
+// form.querySelectorAll('.next-btn').forEach(btn => {
+//   btn.addEventListener('click', () => {
+//     if (currentStep < totalSteps - 1) {
+//       currentStep++;
+//       showStep(currentStep);
+//     }
+//   });
+// });
+
+// form.querySelectorAll('.prev-btn').forEach(btn => {
+//   btn.addEventListener('click', () => {
+//     if (currentStep > 0) {
+//       currentStep--;
+//       showStep(currentStep);
+//     }
+//   });
+// });
+
+// showStep(currentStep);
+
+// form.addEventListener('submit', e => {
+//   e.preventDefault();
+//   alert('Form submitted!');
+// });
+
+const form = document.getElementById('progressForm');
 const steps = form.querySelectorAll('.form-step');
 const progressBar = form.querySelector('.progress-bar');
-const progressText = form.querySelector('.progress-text');
-const totalSteps = steps.length;
+const currentStepSpan = document.getElementById('currentStep');
+const totalStepsSpan = document.getElementById('totalSteps');
+const percentageSpan = document.getElementById('percentage');
 
+const totalSteps = steps.length;
 let currentStep = 0;
 
+totalStepsSpan.textContent = totalSteps;
+
 function updateProgress() {
-  const percent = ((currentStep + 1) / totalSteps) * 100;
+  const percent = Math.round(((currentStep + 1) / totalSteps) * 100);
   progressBar.style.width = percent + '%';
-  progressText.textContent = `Step ${currentStep + 1} of ${totalSteps}`;
+  currentStepSpan.textContent = currentStep + 1;
+  percentageSpan.textContent = percent + '%';
+
+  // Update ARIA attribute
+  form.querySelector('.progress-container').setAttribute('aria-valuenow', percent);
 }
 
 function showStep(index) {
@@ -164,10 +218,9 @@ form.querySelectorAll('.prev-btn').forEach(btn => {
   });
 });
 
-showStep(currentStep);
-
 form.addEventListener('submit', e => {
   e.preventDefault();
-  alert('Form submitted!');
+  alert('Form submitted! Thanks!');
 });
 
+showStep(currentStep);
