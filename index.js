@@ -224,3 +224,42 @@ form.addEventListener('submit', e => {
 });
 
 showStep(currentStep);
+
+const btn = document.getElementById('show-details-btn');
+const content = document.getElementById('extra-content');
+
+btn.addEventListener('click', () => {
+  const isHidden = content.classList.toggle('hidden');
+  btn.setAttribute('aria-expanded', !isHidden);
+  if (!isHidden) {
+    content.focus();
+  }
+});
+
+document.querySelectorAll('.details-btn').forEach(button => {
+  button.addEventListener('click', () => {
+    const product = button.closest('.product');
+    const details = product.querySelector('.product-details');
+    const isHidden = details.classList.toggle('hidden');
+    product.setAttribute('aria-expanded', !isHidden);
+    if (!isHidden) {
+      details.focus();
+      button.textContent = 'Hide details';
+    } else {
+      button.textContent = 'More details';
+    }
+  });
+});
+
+const toggleBtn = document.querySelector('.info-toggle');
+const infoPanel = document.getElementById('product-info');
+
+toggleBtn.addEventListener('click', () => {
+  const isHidden = infoPanel.classList.toggle('hidden');
+  toggleBtn.setAttribute('aria-expanded', !isHidden);
+  toggleBtn.textContent = isHidden ? 'More Info' : 'Hide Info';
+
+  if (!isHidden) {
+    infoPanel.focus();
+  }
+});
