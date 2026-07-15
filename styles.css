@@ -774,3 +774,12 @@ html {
 .vw {
   width: 10vw;
 }
+
+.calc-box {
+  width: calc(100% - 40px);
+  padding: 10px;
+  background: steelblue;
+  color: white;
+  text-align: center;
+  border: 2px solid black;
+}
