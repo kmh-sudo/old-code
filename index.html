@@ -2,14 +2,272 @@
 
 <button id="theme-toggle">Toggle Dark Mode</button>
 
-<div class="content">
-  <h1>Color Saturation in Dark Mode</h1>
-  <p>Compare the two buttons below. The first uses a saturated color, the second is desaturated for better accessibility in dark mode.</p>
+<nav class="main-nav">
+  <a href="#">Home</a>
+  <a href="#">Electronics</a>
+  <a href="#">Phones</a>
+</nav>
+<div class="breadcrumbs">
+  Home &gt; Electronics &gt; Phones &gt; Smartphone XYZ
+</div>
 
-  <div class="buttons">
-    <button class="saturated">Saturated Button</button>
-    <button class="desaturated">Desaturated Button</button>
+<div class="content">
+  <h1>Dark Mode Contrast Comparison</h1>
+  <p>Compare the two sections below. One uses pure black and white, the other uses dark gray and light gray for better readability.</p>
+
+  <div class="dark-mode-examples">
+    <div class="box harsh-dark">
+      <h2>High Contrast</h2>
+      <p>Pure black background with white text. While readable, it can be harsh on the eyes.</p>
+    </div>
+
+    <div class="box soft-dark">
+      <h2>Soft Contrast</h2>
+      <p>Dark gray background with light gray text. Easier to read and more comfortable for long periods.</p>
+    </div>
   </div>
 </div>
+
+
+<!-- <div class="card">
+  <img src="https://placehold.co/150x150" alt="Example Product Image">
+  <h2><strong><em>Product Name: Ultimate Edition</em></strong></h2>
+  <p>
+    This is a great product that you will love! It has many features and benefits that will make your life easier and more enjoyable. Whether you're at home or on the go, this product is perfect for all situations. Don’t miss out on this incredible offer, buy now and experience the difference!
+  </p>
+  <button>Buy Now</button>
+  <button>Learn More</button>
+  <button>Add to Wishlist</button>
+  <p><strong>Only 3 left in stock!</strong></p>
+  <p><em>Rated 4.8 stars by 2,391 customers</em></p>
+</div> -->
+
+
+<!-- <div class="card">
+  <img src="https://placehold.co/150x150" alt="Example Product Image">
+  <h2>Product Name</h2>
+  <button>Buy Now</button>
+</div> -->
+<div class="card">
+  <a href="#">
+    <img src="https://placehold.co/150x150" alt="Example Product Image">
+    <h2>Product Name</h2>
+    <button>Buy Now</button>
+  </a>
+</div>
+
+
+<!-- <div class="pagination"> -->
+  <!-- <div class="post">Post 1</div>
+  <div class="post">Post 2</div>
+  <div class="post">Post 3</div> -->
+  <!-- More posts will be on the next pages -->
+<!-- </div>
+<div class="pagination-controls">
+  <button class="prev" disabled>Previous</button>
+  <button class="next">Next</button>
+</div> -->
+<button id="open-modal">Open Modal</button>
+<dialog>
+  <h2>Subscribe to our Newsletter!</h2>
+  <p>Get the latest updates and offers.</p>
+  <button>Subscribe</button>
+  <button>Close</button>
+</dialog>
+
+
+<div class="infinite-scroll">
+  <div class="post">Post 1</div>
+  <div class="post">Post 2</div>
+  <div class="post">Post 3</div>
+   <div class="post">Post 3</div>
+   <div class="post">Post 1</div>
+  <div class="post">Post 2</div>
+  <div class="post">Post 3</div>
+   <div class="post">Post 3</div>
+  <!-- More posts will load when the user clicks "Load More" -->
+</div>
+<button class="load-more">Load More</button>
+<!-- 
+<button id="open-modal">Open Modal</button>
+<dialog>
+  <h2>Subscribe to our Newsletter!</h2>
+  <p>Get the latest updates and offers.</p>
+  <button>Subscribe</button>
+  <button>Close</button>
+</dialog> -->
+<!-- <div class="shopping-cart">
+  <h2>Your Cart</h2>
+  <ul class="cart-items">
+    <li class="cart-item">
+      <span class="item-name">T-Shirt</span>
+      <input type="number" min="1" value="2" class="quantity-input" aria-label="Quantity for T-Shirt" />
+      <button class="remove-btn">Remove</button>
+    </li>
+    <li class="cart-item">
+      <span class="item-name">Hat</span>
+      <input type="number" min="1" value="1" class="quantity-input" aria-label="Quantity for Hat" />
+      <button class="remove-btn">Remove</button>
+    </li>
+  </ul>
+</div> -->
+
+<div class="progressive-disclosure">
+  <button id="show-details-btn" aria-expanded="false" aria-controls="extra-content">
+    Show More Details
+  </button>
+  <div id="extra-content" class="hidden" tabindex="-1">
+    <p>
+      Here are additional details that are revealed only when you want to see them.
+      This keeps the interface clean and reduces cognitive load.
+    </p>
+  </div>
+</div>
+
+
+
+<form id="progressForm">
+  <div class="form-progress" aria-label="Form progress">
+    <label class="progress-label">Step <span id="currentStep">1</span> of <span id="totalSteps">4</span> (<span id="percentage">25%</span>)</label>
+    <div class="progress-container" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="25">
+      <div class="progress-bar"></div>
+    </div>
+  </div>
+
+  <!-- Step 1 -->
+  <fieldset class="form-step active">
+    <legend>Basic Information</legend>
+    <p>Please enter your basic information.</p>
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <button type="button" class="next-btn">Next</button>
+  </fieldset>
+
+  <!-- Step 2 -->
+  <fieldset class="form-step">
+    <legend>Contact Details</legend>
+    <p>How can we reach you?</p>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <button type="button" class="prev-btn">Previous</button>
+    <button type="button" class="next-btn">Next</button>
+  </fieldset>
+
+  <!-- Step 3 -->
+  <fieldset class="form-step">
+    <legend>Address</legend>
+    <p>Where do you live?</p>
+    <label for="address">Street:</label>
+    <input type="text" id="address" name="address" required>
+
+    <button type="button" class="prev-btn">Previous</button>
+    <button type="button" class="next-btn">Next</button>
+  </fieldset>
+
+  <!-- Step 4 -->
+  <fieldset class="form-step">
+    <legend>Review</legend>
+    <p>Review your answers before submitting.</p>
+
+    <button type="button" class="prev-btn">Previous</button>
+    <button type="submit">Submit</button>
+  </fieldset>
+</form>
+
+<div class="product-list">
+  <div class="product" tabindex="0" aria-expanded="false" aria-controls="details-1">
+    <img src="https://placehold.co/150x150" alt="Example Product Image" />
+
+    <button class="details-btn" aria-label="Show more details for Product 1">More details</button>
+    <div id="details-1" class="product-details hidden" tabindex="-1">
+      <p><strong>Product 1:</strong> This is a great product with awesome features that you'll love.</p>
+      <ul>
+        <li>Feature A</li>
+        <li>Feature B</li>
+        <li>Feature C</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="product" tabindex="0" aria-expanded="false" aria-controls="details-2">
+    <img src="https://placehold.co/150x150" alt="Example Product Image" />
+
+    <button class="details-btn" aria-label="Show more details for Product 2">More details</button>
+    <div id="details-2" class="product-details hidden" tabindex="-1">
+      <p><strong>Product 2:</strong> Another fantastic item with lots of benefits for your daily use.</p>
+      <ul>
+        <li>Benefit X</li>
+        <li>Benefit Y</li>
+        <li>Benefit Z</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="info-section">
+  <h2>Order Summary</h2>
+  <p><strong>Items in Cart:</strong> 3</p>
+  <p><strong>Total Price:</strong> $75.00</p>
+  <div class="advanced-options">
+    <button id="toggle-advanced-btn" aria-expanded="false" aria-controls="advanced-details">
+      Show Advanced Options
+    </button>
+    <div id="advanced-details" class="hidden" tabindex="-1">
+      <p>Apply coupon codes, gift wrapping, or select shipping preferences here.</p>
+      <form>
+        <label for="coupon">Coupon Code:</label><br />
+        <input type="text" id="coupon" name="coupon" /><br /><br />
+        <label>
+          <input type="checkbox" name="gift-wrap" /> Gift wrap this order
+        </label><br /><br />
+        <label for="shipping">Shipping method:</label><br />
+        <select id="shipping" name="shipping">
+          <option value="standard">Standard (Free)</option>
+          <option value="express">Express ($10.00)</option>
+        </select>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div class="product-preview">
+  <img src="https://placehold.co/150x150" alt="Example Product Image" />
+
+  <h3>Sample Product</h3>
+  <p class="price">$49.99</p>
+  <button class="info-toggle" aria-expanded="false" aria-controls="product-info">
+    More Info
+  </button>
+  <div id="product-info" class="product-info hidden" tabindex="-1">
+    <p>This product is made from high-quality materials and comes with a 2-year warranty. Perfect for everyday use.</p>
+    <ul>
+      <li>Durable and lightweight</li>
+      <li>Available in multiple colors</li>
+      <li>Free shipping included</li>
+    </ul>
+  </div>
+</div>
+
+
+<div class="units">
+  <div class="unit px">px</div>
+  <div class="unit inch">in</div>
+  <div class="unit cm">cm</div>
+  <div class="unit mm">mm</div>
+  <div class="unit q">q</div>
+  <div class="unit pc">pc</div>
+  <div class="unit pt">pt</div>
+</div>
+
+<div class="parent">
+  <div class="box percent">50%</div>
+  <div class="box em">2em</div>
+  <div class="box rem">2rem</div>
+  <div class="box vh">10vh</div>
+  <div class="box vw">10vw</div>
+</div>
+<div class="calc-box">calc()</div>
 
 <script src="index.js"></script>
