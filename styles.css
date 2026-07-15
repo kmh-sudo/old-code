@@ -733,3 +733,44 @@ h2 {
   width: 36pt;
   height: 36pt;
 }
+
+html {
+  font-size: 16px;
+}
+
+.parent {
+  width: 200px;
+  font-size: 20px;
+  border: 2px dashed #555;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.box {
+  background: seagreen;
+  color: white;
+  text-align: center;
+  padding: 6px;
+}
+
+.percent {
+  width: 50%;
+}
+
+.em {
+  font-size: 2em;
+}
+
+.rem {
+  font-size: 2rem;
+}
+
+.vh {
+  height: 10vh;
+}
+
+.vw {
+  width: 10vw;
+}
