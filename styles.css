@@ -165,6 +165,7 @@ dialog::backdrop {
 }
 
 
+
 /* .infinite-scroll {
   display: flex;
   flex-direction: column;
@@ -682,4 +683,53 @@ h2 {
 
 .hidden {
   display: none;
+}
+
+.units {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: flex-end;
+}
+
+.unit {
+  background: steelblue;
+  color: white;
+  text-align: center;
+  padding: 4px;
+}
+
+.px {
+  width: 40px;
+  height: 40px;
+}
+
+.inch {
+  width: 0.5in;
+  height: 0.5in;
+}
+
+.cm {
+  width: 1cm;
+  height: 1cm;
+}
+
+.mm {
+  width: 10mm;
+  height: 10mm;
+}
+
+.q {
+  width: 40q;
+  height: 40q;
+}
+
+.pc {
+  width: 6pc;
+  height: 6pc;
+}
+
+.pt {
+  width: 36pt;
+  height: 36pt;
 }
