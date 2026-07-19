@@ -816,4 +816,18 @@ li::marker {
   height: 40vh;
 }
 
+.radial-gradient {
+  background: radial-gradient(circle, red, blue);
+  height: 40vh;
+}
+
+.custom-radial-gradient {
+  background: radial-gradient(ellipse at top left, red, blue);
+  height: 40vh;
+}
+
+.precise-gradient {
+  background: linear-gradient(to right, red 20%, yellow 40%, blue 80%);
+  height: 40vh;
+}
 
